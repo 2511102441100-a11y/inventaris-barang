@@ -1,0 +1,5 @@
+# Folder ini hanya untuk gambar: blokir eksekusi/akses file PHP dan daftar isi folder
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>

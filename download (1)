@@ -1,0 +1,4 @@
+# File ekspor database tidak boleh diunduh lewat browser
+<Files "database.sql">
+    Require all denied
+</Files>
